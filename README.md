@@ -338,17 +338,6 @@ and all applications are running properly.
 * the system shows an improved resistance against power loss.
 
 
-## Author
-
-G. Schmitt
-
-
-## Version History
-
-* 1.0
-    * initial release
-
-
 ## Acknowledgments
 
 My Inspiration:

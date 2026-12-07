@@ -1,7 +1,5 @@
 # Improving the Reliability of RaspberryPi for Server Systems
 
-Release 1.0
-
 generally a RaspberryPi is not very reliable to be used for running 24/7 server systems.
 the prime reason why a RaspberryPi unexpectedly crashes is most likely a corrupted sdcard.
 this article suggests a solution to improve the reliability of a RaspberryPi and make it feasible to run high availability 24/7 systems like internet-webserver, monitoring-server, firewall-server, dns-server, honeypot-server and so on.

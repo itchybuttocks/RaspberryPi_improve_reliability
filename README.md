@@ -232,7 +232,7 @@ tmpfs            18M     0   18M   0% /run/user/1000
 ```
 
 result:
-the mount point '/media/usb1' refers to an external memory and can be ignored for further write-protection considerations.
+the mount point '/media/usb1' refers to an external memory and can therefore be ignored.
 
 
 
@@ -270,7 +270,6 @@ commands to set the write-protection of directories and files on sdcard:
 > find /usr -not -type l -exec chattr +i {} \;
 > find /srv -not -type l -exec chattr +i {} \;
 > find /mnt -not -type l -exec chattr +i {} \;
-> find /bigbuffer -not -type l -exec chattr +i {} \;
 ```
 
 some system files and symlinks cannot be set with "chattr".
@@ -338,7 +337,7 @@ and all applications are running properly.
 
 ## Acknowledgments
 
-ny Inspiration:
+my inspirations:
 * the linux command "chattr".
 
 

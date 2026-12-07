@@ -338,7 +338,7 @@ and all applications are running properly.
 
 ## Acknowledgments
 
-My Inspiration:
+ny Inspiration:
 * the linux command "chattr".
 
 

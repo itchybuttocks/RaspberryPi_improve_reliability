@@ -1,5 +1,2 @@
-*.ejs linguist-detectable=false
-*.css linguist-detectable=false
-*.js linguist-detectable=false
-*.md linguist-detectable=true
-*.md linguist-language=Linux
+*.md linguist-documentation=false
+*.md linguist-detectable

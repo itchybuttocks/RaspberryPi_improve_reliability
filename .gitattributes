@@ -1,4 +1,5 @@
 *.ejs linguist-detectable=false
 *.css linguist-detectable=false
-*.js linguist-detectable=true
-*.js linguist-language=Markdown
+*.js linguist-detectable=false
+*.md linguist-detectable=true
+*.md linguist-language=Markdown

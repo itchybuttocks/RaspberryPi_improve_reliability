@@ -1,4 +1,4 @@
 *.ejs linguist-detectable=false
 *.css linguist-detectable=false
 *.js linguist-detectable=true
-*.js linguist-language=Comments
+*.js linguist-language=Text
